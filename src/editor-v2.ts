@@ -235,45 +235,6 @@ class EditorV2Document {
 			step: this.step,
 		};
 	}
-
-	// Creating ALL Source Code Functions
-	clear()
-	addToOrder(e, t)
-	removeFromOrder(e)
-	getSections
-	getSection(e)
-	getSectionsBefore(e, t)
-	getDescendents()
-	getDescendent(e)
-	getHistoryNode()
-	getHistoryRoot()
-	isDirty()
-	pushChange(e)
-	canPushHistory()
-	pushHistory(e)
-	withPushHistory()
-	canPopHistory()
-	popHistory()
-	canDescendHistory()
-	descendHistory(e)
-	appendText(e, t, r)
-	appendSections(e)
-	getOrderIndex(e)
-	getLastSectiondID()
-	getStep()
-	getText()
-	getTextWithSourcePrefix(e)
-	getParagraphWithSourcePrefix(e)
-	getLength()
-	toString()
-	toJSON()
-	getSectionForCharacterPosition(e)
-	getSectionsForCharacterRange(e, t)
-	findText(e)
-	findAllText(e)
-
-	// Seems to be the MAJOR return, that has more sub functions
-	get scriptAccessor()
 }
 
 class EditorV2History {
